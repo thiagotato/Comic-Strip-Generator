@@ -1,8 +1,9 @@
 from PIL import Image, ImageDraw
 
-im = Image.new("RGB", (100,100), (13, 22, 3))
-draw = ImageDraw.Draw(im)
-draw.line((0, 0) + im.size, fill=128)
-draw.line((0, im.size[1], im.size[0], 0), fill=128)
+class BackGroud():
+    def __init__(self):
+        background = Image.new("RGB", (300,300), (255, 255, 255))
+        background.show()
+# ellipsis ImageDraw,ellipsis()
 
-im.show()
+test = BackGroud()
